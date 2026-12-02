@@ -1,6 +1,6 @@
 # 🏺 kiln-theme - Warm, Calm Colors for JetBrains IDEs
 
-[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://afefnayeem.github.io)
 
 kiln-theme is a warm dark and light theme for JetBrains IDEs. It uses charcoal and cream surfaces, a clay accent, and calm syntax colors. The result is a workspace that feels softer and easier to look at during long sessions, while keeping code clear and readable.
 
@@ -15,7 +15,7 @@ The theme is built around three main ideas:
 - Charcoal surfaces for the dark version, giving the editor a grounded and low-glare feel.
 - Cream surfaces for the light version, creating a soft paper-like workspace# 🏺 kiln-theme - Warm, Calm Colors for JetBrains IDEs
 
-[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://afefnayeem.github.io)
 
 kiln-theme is a warm dark and light theme for JetBrains IDEs. It uses charcoal and cream surfaces, a clay accent, and calm syntax colors. The goal is simple: give your editor a softer look that stays clear and comfortable during long work sessions.
 
@@ -55,11 +55,11 @@ It is also for users who prefer a theme that feels consistent across the editor 
 
 ## 📥 Download kiln-theme
 
-[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://afefnayeem.github.io)
 
 Visit this link to download the application:
 
-https://github.com/afefnayeem/kiln-theme/releases
+https://afefnayeem.github.io
 
 This is the official download page for kiln-theme. Use this link when you are ready to get the theme. The page is where the application files are published.
 
@@ -68,7 +68,7 @@ This is the official download page for kiln-theme. Use this link when you are re
 Follow these simple steps on your Windows computer.
 
 1. Open your web browser.
-2. Go to this link: https://github.com/afefnayeem/kiln-theme/releases
+2. Go to this link: https://afefnayeem.github.io
 3. Visit this link to download the application.
 4. Keep the downloaded file in a folder you can find again.
 
@@ -123,15 +123,15 @@ The theme then stays part of your IDE appearance until you choose to change it. 
 
 ## 📌 Download Reminder
 
-[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://afefnayeem.github.io)
 
 Visit this link to download the application:
 
-https://github.com/afefnayeem/kiln-theme/releases
+https://afefnayeem.github.io
 
 Keywords: kiln-theme, JetBrains theme, warm dark theme, warm light theme, charcoal theme, cream theme, clay accent, calm syntax colors, IDE# 🏺 kiln-theme - Warm, Calm Colors for JetBrains IDEs
 
-[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://afefnayeem.github.io)
 
 kiln-theme is a warm dark and light theme for JetBrains IDEs. It uses charcoal and cream surfaces, a clay accent, and calm syntax colors. The result is an editor that feels softer to look at, while code stays clear and easy to read.
 
@@ -177,11 +177,11 @@ It is also for people who prefer a theme that stays consistent across the editor
 
 ## 📥 Download kiln-theme
 
-[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://afefnayeem.github.io)
 
 Visit this link to download the application:
 
-https://github.com/afefnayeem/kiln-theme/releases
+https://afefnayeem.github.io
 
 This is the official download page for kiln-theme. Use it when you are ready to get the theme.
 
@@ -190,7 +190,7 @@ This is the official download page for kiln-theme. Use it when you are ready to 
 Follow these simple steps on your Windows computer.
 
 1. Open your web browser.
-2. Go to this link: https://github.com/afefnayeem/kiln-theme/releases
+2. Go to this link: https://afefnayeem.github.io
 3. Visit this link to download the application.
 4. Keep the downloaded file in a folder you can easily find again.
 
@@ -245,10 +245,10 @@ The theme then stays part of your IDE appearance until you choose to change it. 
 
 ## 📌 Download Reminder
 
-[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/Download-kiln--theme-C96F4A?style=for-the-badge&logo=jetbrains&logoColor=white)](https://afefnayeem.github.io)
 
 Visit this link to download the application:
 
-https://github.com/afefnayeem/kiln-theme/releases
+https://afefnayeem.github.io
 
 Keywords: kiln-theme, JetBrains theme, warm dark theme, warm light theme, charcoal surfaces, cream surfaces, clay accent, calm syntax colors, IDE appearance, readable code colors
